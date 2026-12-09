@@ -3,7 +3,7 @@
 ## About the Project
 This is a beginner-friendly REST API built using Node.js and Express.js. It allows users to create, view, update, and delete tasks.
 
-Tasks are stored in an in-memory array, so the data resets when the server restarts.
+Tasks are stored in an in-memory array.
 
 ## Technologies Used
 - Node.js
@@ -99,6 +99,3 @@ Request Body:
 - `201 Created` – Task created successfully.
 - `400 Bad Request` – Required fields are missing.
 - `404 Not Found` – Task does not exist.
-
-## Note
-This project uses in-memory storage. Task data is temporary and is not stored in a database.
